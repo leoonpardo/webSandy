@@ -19,10 +19,9 @@ justify-content: flex-start; /* Pegado a la izquierda horizontalmente */
 .titulox img{
     font-size: 12px;
     width: 30px;
+    margin-left: 7px; 
 }
-.no-bold {
-    font-weight: normal;
-}
+
 .cabesera {
     box-shadow: 0 4px 8px rgba(0,0,0,0.3); 
 
@@ -37,7 +36,7 @@ justify-content: flex-start; /* Pegado a la izquierda horizontalmente */
 .item_cabecera {
     display: flex;
     align-items: center;
-    justify-content: center;
+    justify-content: flex-end;
     font-size: 13px;
 }
 .item_cabecera h3 {
@@ -59,35 +58,105 @@ justify-content: flex-start; /* Pegado a la izquierda horizontalmente */
     display: flex; 
 }
 #car_item {
+
     width : 25%;
+    background-size: cover; 
     flex: 0 0 100%; /* cada item ocupa todo el ancho */
+    height: 600px;    
 }
-#car_item img {
-    width:100%;
-    display:block 
+#car_item h1 {
+  margin: 200px;
+  color: white;              /* contraste sobre la imagen */
+  font-size: 3em;
+  text-shadow: 2px 2px 8px rgba(0,0,0,1); /* para que se lea mejor */
+  width: 600px; 
+    
+  
 }
+.boton_carrusel{
+    background-color: salmon;
+  margin-top: 70px;
+  margin-left: 200px; 
+  width: 200px; 
+  height: 60px; 
+  border-radius: 50px;  
+  display: flex; 
+  justify-content: center; 
+  align-items: center; 
+  font-weight: bolder ; 
+   transition: transform 0.3s ease, background-color 0.3s ease; /* transición suave */ 
+   
+}
+.boton_carrusel:hover {
+  background-color: rgba(255,233,145); /* capa clara */
+  transform: scale(1.1); /* agrandar un poco */
+  box-shadow: 0 0 15px rgba(255,255,255,0.8); /* brillo */
+}
+#car_item p {
+  margin-top: -200px;
+  margin-left: 200px; 
+  
+  color: white;              /* contraste sobre la imagen */
+  font-size: 1.5em;
+  text-shadow: 2px 2px 8px rgba(0,0,0,1); /* para que se lea mejor */
+  width: 600px; 
+  
+}
+
 .targetas {
     display: grid;
-    grid-template-columns: repeat(auto-fit , minmax(400px, 1fr));
+    grid-template-columns: repeat(auto-fit , minmax(350px, 1fr));
     gap: 40px;
 }
 
-.targ_item {
-    object-fit: contain;
-    width: 100%;
-  height: auto;
+a {
+  text-decoration: none; /* quita el subrayado */
+  color: inherit;        /* opcional: usa el color del texto padre */
+   transition: transform 0.3s ease, background-color 0.3s ease; /* transición suave */ 
+  font-weight: bolder; 
 }
+a:hover {
+  transform: scale(1.01); /* agrandar un poco */
+   box-shadow: 0 8px 20px rgba(0,0,0,0.8); /* sombra suave */ 
+   border-radius: 5px;   
+}
+
+
+.targ_item {
+    background-size: cover; 
+    width: 100%;
+    height: 430px;
+    border-radius: 15px;  
+    display: flex;
+    flex-direction: column;
+   transition: transform 0.3s ease, background-color 0.3s ease; /* transición suave */ 
+}
+.targ_item:hover {
+  transform: scale(1.1); /* agrandar un poco */
+   box-shadow: 0 8px 20px rgba(0,0,0,0.8); /* sombra suave */ 
+}
+
 .master_targ_info {
    padding: 20px; 
-   margin-top: -105px; 
    color: white; 
+   margin-top: auto; 
    
 }
-.targ_item img{
-    object-fit: contain;
-    width: 100%;
-    border-radius: 15px; 
-  height: auto;
+.puntuacion_info{
+   height: 30px; 
+   width: 60px; 
+   padding: 20px; 
+   align-self: flex-end;   
+}
+.puntuacion_valor{
+    background-color: white;
+    border-radius: 10px; 
+    display: flex; 
+    padding: 5px;    
+}
+.puntuacion_valor img {
+    height: auto;
+    margin-right: 3px; 
 }
 .master {
     display: grid;
@@ -101,3 +170,45 @@ justify-content: flex-start; /* Pegado a la izquierda horizontalmente */
     justify-content: space-between; 
     align-items: center; 
 }
+
+.targ_info img {
+    width: 25px; 
+    filter: invert(1);
+}
+.location_info{
+    display: flex;
+}
+
+.footer {
+    background-color: rgb(53, 48, 56);
+    display: grid; 
+    grid-template-columns: repeat(auto-fit , minmax(200px, 1fr));
+    padding: 20px;    
+    color: white; 
+    gap: 30px; 
+}
+.fot_info {
+    height: 250px; 
+}
+
+.footer_master {
+    margin-top: 60px; 
+    background-color: rgb(53, 48, 56);
+    display: grid; 
+    grid-template-columns:  1fr 5fr 1fr; 
+    padding-bottom: 60px; 
+    padding-top: 30px; 
+    
+}
+.foter_linea {
+    background-color: rgb(53, 48, 56);
+}
+.linea {
+
+  margin: 0px auto;
+    background-color:white;
+  width: 95%;
+  height: 1px;
+  
+}
+
